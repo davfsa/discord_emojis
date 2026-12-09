@@ -2,8 +2,8 @@ name: Update watcher
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 10 * * *" # Every day at 10:00 UTC
+#  schedule:
+#    - cron: "0 10 * * *" # Every day at 10:00 UTC
 
 jobs:
   check_for_new_version:
